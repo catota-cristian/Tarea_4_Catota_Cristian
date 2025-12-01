@@ -1,0 +1,10 @@
+id,titulo,duracion,genero,tipo,atributo_especial
+1,Avatar,162,Ciencia Ficción,20th Century Studios,PELICULA
+2,El Padrino,175,Drama,Paramount Pictures,PELICULA
+3,Toy Story,81,Animación,Pixar,PELICULA
+4,Game of Thrones,60,Fantasia,8,SERIE
+5,Stranger Things,50,Ciencia Ficción,4,SERIE
+6,Cosmos,45,Ciencia,Astronomía,DOCUMENTAL
+7,The Social Dilemma,94,Documental,Tecnología,DOCUMENTAL
+8,Cyberpunk 2077,3000,RPG,PC,Alto,VIDEOJUEGO
+9,VR Museum,60,Educativo,Realidad Virtual,Oculus Rift,EXPERIENCIA_VIRTUAL
